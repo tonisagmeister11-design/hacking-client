@@ -427,12 +427,21 @@ public final class MatrixScreen extends Screen {
       Render2D.rect(gfx, 0, 0, this.width, OBEN, 0xF0000000);
       Render2D.textShadow(gfx, "M A T R I X", 6, 8, GRUEN);
       String zustand = MatrixClient.eingefroren() ? "WELT EINGEFROREN" : "Welt laeuft";
-      Render2D.textShadow(gfx, zustand, 80, 8, MatrixClient.eingefroren() ? 0xFF66CCFF : 0xFFFFAA33);
+      int x = 6 + Render2D.width("M A T R I X") + 14;
+      Render2D.textShadow(gfx, zustand, x, 8, MatrixClient.eingefroren() ? 0xFF66CCFF : 0xFFFFAA33);
+      x += Render2D.width(zustand) + 14;
       String d = this.dim.replace("minecraft:", "");
       String pos = this.inKarte(mx, my) ? "  " + (int)Math.floor(this.weltX(mx)) + " / " + (int)Math.floor(this.weltZ(my)) : "";
-      Render2D.textShadow(gfx, d + pos + "   1:" + String.format(java.util.Locale.ROOT, "%.2f", 1 / this.massstab), 190, 8, 0xFFB0FFB0);
-      String hilfe = "F Frieren  D Dimension  C Mitte  B Block  [ ] Radius  - + Staerke  Esc";
-      Render2D.text(gfx, hilfe, this.width - Render2D.width(hilfe) - 6, 8, 0xFF5FA070);
+      String info = d + pos + "   1:" + String.format(java.util.Locale.ROOT, "%.2f", 1 / this.massstab);
+      Render2D.textShadow(gfx, info, x, 8, 0xFFB0FFB0);
+      x += Render2D.width(info) + 14;
+      String[] hilfen = {"F Frieren  D Dimension  C Mitte  B Block  [ ] Radius  - + Staerke  Esc", "F  D  C  B  [ ]  - +  Esc"};
+      for (String hilfe : hilfen) {
+         if (this.width - Render2D.width(hilfe) - 6 >= x) {
+            Render2D.text(gfx, hilfe, this.width - Render2D.width(hilfe) - 6, 8, 0xFF5FA070);
+            break;
+         }
+      }
    }
 
    private void liste(GuiGraphicsExtractor gfx, int mx, int my) {
