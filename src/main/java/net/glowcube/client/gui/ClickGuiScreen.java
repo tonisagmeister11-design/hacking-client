@@ -448,13 +448,13 @@ public final class ClickGuiScreen extends Screen {
    public boolean keyPressed(KeyEvent event) {
       int key = event.key();
       if (this.belegt != null) {
-         this.belegt.setKey(key == 256 ? -1 : key);
+         this.belegt.setKey(key == Netz.TASTE_ESC ? -1 : key);
          this.belegt = null;
          this.speichern();
          return true;
       } else {
          if (this.sucheAktiv || !this.suche.isEmpty()) {
-            if (key == 259) {
+            if (key == Netz.TASTE_RUECK) {
                if (!this.suche.isEmpty()) {
                   this.suche = this.suche.substring(0, this.suche.length() - 1);
                }
@@ -462,17 +462,17 @@ public final class ClickGuiScreen extends Screen {
                return true;
             }
 
-            if (key == 256) {
+            if (key == Netz.TASTE_ESC) {
                this.suche = "";
                this.sucheAktiv = false;
                return true;
             }
          }
 
-         if (this.bereich != null && key == 256) {
+         if (this.bereich != null && key == Netz.TASTE_ESC) {
             this.bereich = null;
             return true;
-         } else if (this.bereich != null && key == 268) {
+         } else if (this.bereich != null && key == Netz.TASTE_POS1) {
             Layout.zuruecksetzen();
             this.speichern();
             return true;

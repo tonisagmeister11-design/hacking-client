@@ -195,6 +195,7 @@ public final class ModuleManager {
       }
 
       this.add(new Spammer());
+      this.add(new net.glowcube.client.module.misc.MatrixHack());
       this.add(new ClickGuiModule());
       this.add(new Panic());
       this.add(new Nuker());

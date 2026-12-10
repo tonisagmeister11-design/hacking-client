@@ -45,12 +45,14 @@ public final class GlowCubeClient implements ClientModInitializer {
       config.load();
       modules.armLoaded();
       net.glowcube.client.extras.Weihnachten.registrieren();
+      net.glowcube.client.matrix.MatrixClient.registrieren();
       ClientTickEvents.END_CLIENT_TICK.register((EndTick)client -> this.onTick());
       RenderBruecke.registriere(modules, this.hud);
       ClientPlayConnectionEvents.DISCONNECT.register((Disconnect)(handler, client) -> {
          PvpFreigabe.zuruecksetzen();
          AgentStatus.leeren();
          modules.onWorldLeave();
+         net.glowcube.client.matrix.MatrixClient.zuruecksetzen();
       });
       ClientChunkEvents.CHUNK_LOAD.register((Load)(welt, chunk) -> Search.chunkGeladen(chunk.getPos()));
       ClientChunkEvents.CHUNK_UNLOAD.register((Unload)(welt, chunk) -> Search.chunkEntladen(chunk.getPos()));

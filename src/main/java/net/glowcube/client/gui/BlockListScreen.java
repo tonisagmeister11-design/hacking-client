@@ -174,13 +174,13 @@ public final class BlockListScreen extends Screen {
 
    public boolean keyPressed(KeyEvent event) {
       int key = event.key();
-      if (key == 259) {
+      if (key == Netz.TASTE_RUECK) {
          if (!this.input.isEmpty()) {
             this.input = this.input.substring(0, this.input.length() - 1);
          }
 
          return true;
-      } else if (key == 257 && !this.input.isEmpty()) {
+      } else if (key == Netz.TASTE_ENTER && !this.input.isEmpty()) {
          List<String> found = this.entries();
          if (!found.isEmpty()) {
             this.list.add(found.get(0));
@@ -188,7 +188,7 @@ public final class BlockListScreen extends Screen {
          }
 
          return true;
-      } else if (key == 256) {
+      } else if (key == Netz.TASTE_ESC) {
          this.onClose();
          return true;
       } else {

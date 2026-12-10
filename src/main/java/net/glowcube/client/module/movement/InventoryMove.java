@@ -47,19 +47,19 @@ public final class InventoryMove extends Module {
 
          if (this.pfeiltasten.get()) {
             float d = this.drehTempo.getFloat();
-            if (Netz.tasteUnten(262)) {
+            if (Netz.tasteUnten(79)) {
                this.player().setYRot(this.player().getYRot() + d);
             }
 
-            if (Netz.tasteUnten(263)) {
+            if (Netz.tasteUnten(80)) {
                this.player().setYRot(this.player().getYRot() - d);
             }
 
-            if (Netz.tasteUnten(264)) {
+            if (Netz.tasteUnten(81)) {
                this.player().setXRot(Math.min(90.0F, this.player().getXRot() + d));
             }
 
-            if (Netz.tasteUnten(265)) {
+            if (Netz.tasteUnten(82)) {
                this.player().setXRot(Math.max(-90.0F, this.player().getXRot() - d));
             }
          }

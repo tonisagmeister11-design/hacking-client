@@ -25,5 +25,9 @@
     "HeightRangePlacementAccessor",
     "RarityFilterAccessor",
     "MinecraftAccessor"
+  ],
+  "mixins": [
+    "DisplayAccessor",
+    "ItemDisplayAccessor"
   ]
 }

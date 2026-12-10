@@ -72,7 +72,16 @@ public final class ConfigManager {
                if (moduleTree.has(module.name())) {
                   JsonObject entry = moduleTree.getAsJsonObject(module.name());
                   if (entry.has("key")) {
-                     module.setKey(entry.get("key").getAsInt());
+                     int taste = entry.get("key").getAsInt();
+                     // Alte GLFW-Codes aus frueheren Versionen auf SDL-Scancodes umstellen.
+                     if (taste == 342) {
+                        taste = 226;
+                     } else if (taste == 344) {
+                        taste = 229;
+                     } else if (taste == 85 && module.name().equals("Weltkarte")) {
+                        taste = 24;
+                     }
+                     module.setKey(taste);
                   }
 
                   if (entry.has("settings")) {

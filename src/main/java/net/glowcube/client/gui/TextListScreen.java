@@ -98,18 +98,18 @@ public final class TextListScreen extends Screen {
 
    public boolean keyPressed(KeyEvent event) {
       int key = event.key();
-      if (key == 259) {
+      if (key == Netz.TASTE_RUECK) {
          if (!this.eingabe.isEmpty()) {
             this.eingabe = this.eingabe.substring(0, this.eingabe.length() - 1);
          }
 
          return true;
-      } else if (key == 257 || key == 335) {
+      } else if (key == Netz.TASTE_ENTER || key == Netz.TASTE_NUM_ENTER) {
          this.liste.add(this.eingabe);
          this.eingabe = "";
          GlowCubeClient.config().save();
          return true;
-      } else if (key == 256) {
+      } else if (key == Netz.TASTE_ESC) {
          this.onClose();
          return true;
       } else {

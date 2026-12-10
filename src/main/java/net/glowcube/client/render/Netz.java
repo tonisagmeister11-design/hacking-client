@@ -21,11 +21,11 @@ import net.minecraft.world.phys.Vec3;
 public final class Netz {
    private static Field schwungFeld;
    public static final int TASTE_UNBEKANNT = -1;
-   public static final int TASTE_ESC = 256;
-   public static final int TASTE_ENTER = 257;
-   public static final int TASTE_RUECK = 259;
-   public static final int TASTE_POS1 = 268;
-   public static final int TASTE_NUM_ENTER = 335;
+   public static final int TASTE_ESC = 41;
+   public static final int TASTE_ENTER = 40;
+   public static final int TASTE_RUECK = 42;
+   public static final int TASTE_POS1 = 74;
+   public static final int TASTE_NUM_ENTER = 88;
    private static Field extractorFeld;
    private static Field screenFeld;
    private static Field guiFeld;

@@ -9,7 +9,7 @@ import net.glowcube.client.karte.KartenZeichner;
 import net.minecraft.client.Minecraft;
 
 public final class Weltkarte extends HudModul {
-   private static final int TASTE_U = 85;
+   private static final int TASTE_U = 24;
    private final NumberSetting massstab = this.register(
       new NumberSetting("Massstab", "Bloecke je Kartenpunkt - groesser zeigt mehr (nur so weit, wie geladen ist)", 2.0, 1.0, 8.0, 1.0)
    );
@@ -19,7 +19,7 @@ public final class Weltkarte extends HudModul {
 
    public Weltkarte() {
       super("Weltkarte", "Grosse Karte ueber den ganzen Bildschirm (Taste U)", false, Category.KARTE);
-      this.setKey(85);
+      this.setKey(TASTE_U);
    }
 
    @Override

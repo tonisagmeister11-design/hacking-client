@@ -21,7 +21,7 @@ public final class Freelook extends Module {
    private CameraType vorher;
 
    public Freelook() {
-      super("Freelook", "Umsehen, ohne dass sich die Spielfigur mitdreht", Category.OPTIK, 342);
+      super("Freelook", "Umsehen, ohne dass sich die Spielfigur mitdreht", Category.OPTIK, 226);
       instanz = this;
    }
 
