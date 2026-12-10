@@ -85,6 +85,11 @@ und macht Screenshots:
 
 Die Screenshots liegen in `build/run/clientGameTest/screenshots/`.
 
+## Download
+
+* Client: [glowcube-1.1.0+26.4.jar](https://github.com/tonisagmeister11-design/hacking-client/raw/main/download/glowcube-1.1.0%2B26.4.jar)
+* Server-Plugin: [AdminField-26.4.jar](https://github.com/tonisagmeister11-design/hacking-client/raw/main/download/AdminField-26.4.jar)
+
 ## Installation (Spieler)
 
 1. Fabric Loader für Minecraft 26.4 (für Punchy mindestens 0.20.1)
