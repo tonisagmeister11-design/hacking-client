@@ -89,7 +89,8 @@ Die Screenshots liegen in `build/run/clientGameTest/screenshots/`.
 
 * Client 26.4: [glowcube-1.1.0+26.4.jar](https://github.com/tonisagmeister11-design/hacking-client/raw/main/download/glowcube-1.1.0%2B26.4.jar)
 * Client 26.3: [glowcube-1.1.0+26.3.jar](https://github.com/tonisagmeister11-design/hacking-client/raw/main/download/glowcube-1.1.0%2B26.3.jar)
-* Server-Plugin: [AdminField-26.4.jar](https://github.com/tonisagmeister11-design/hacking-client/raw/main/download/AdminField-26.4.jar)
+* Server-Plugin 26.4: [AdminField-26.4.jar](https://github.com/tonisagmeister11-design/hacking-client/raw/main/download/AdminField-26.4.jar)
+* Server-Plugin 26.3: [AdminField-26.3.jar](https://github.com/tonisagmeister11-design/hacking-client/raw/main/download/AdminField-26.3.jar)
 
 ## Installation (Spieler)
 
