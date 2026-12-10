@@ -65,6 +65,9 @@ public final class ClickGuiScreen extends Screen {
       } else if (!this.suche.isEmpty()) {
          this.sucheZeichnen(gfx, mouseX, mouseY);
       } else {
+         if (this.gezogen == null) {
+            Layout.einpassen(this.bereich, this.width);
+         }
          for (Fenster fenster : Layout.imBereich(this.bereich)) {
             this.fensterZeichnen(gfx, fenster, mouseX, mouseY);
          }
