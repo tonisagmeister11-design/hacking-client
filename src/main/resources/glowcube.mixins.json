@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "package": "net.glowcube.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "BlockMixin",
+    "OptionInstanceAccessor",
+    "ServerboundMovePlayerPacketMixin",
+    "DeltaTrackerTimerMixin",
+    "ConnectionMixin",
+    "LocalPlayerMixin",
+    "MultiPlayerGameModeMixin",
+    "MultiPlayerGameModeInteractMixin",
+    "FriendlyByteBufMixin",
+    "CompressionDecoderMixin",
+    "MultiPlayerGameModeAccessor",
+    "ServerboundInteractPacketAccessor",
+    "LivingEntityAccessor",
+    "BlockBehaviourAccessor",
+    "LevelChunkMixin",
+    "CountPlacementAccessor",
+    "HeightRangePlacementAccessor",
+    "RarityFilterAccessor",
+    "MinecraftAccessor"
+  ]
+}

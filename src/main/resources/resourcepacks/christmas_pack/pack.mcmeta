@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "Christmas Pack by Futureazoo (in GlowCube eingebaut)",
+    "pack_format": 15,
+    "min_format": 15,
+    "max_format": 104,
+    "supported_formats": [15, 104]
+  }
+}

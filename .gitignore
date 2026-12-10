@@ -1,0 +1,8 @@
+.gradle/
+build/
+run/
+*.iml
+.idea/
+# Christmas Pack (by Futureazoo) nicht oeffentlich weiterverbreiten - nur lokal einfuegen
+src/main/resources/resourcepacks/christmas_pack/*
+!src/main/resources/resourcepacks/christmas_pack/pack.mcmeta

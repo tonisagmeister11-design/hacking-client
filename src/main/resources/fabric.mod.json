@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "glowcube",
+  "version": "${version}",
+  "name": "GlowCube",
+  "description": "Ein clientseitiger Werkzeugkasten mit X-Ray, ESP, ClickGUI, SeedHunt und OreSim.",
+  "authors": [
+    "GlowCube"
+  ],
+  "license": "GPL-3.0-or-later",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.glowcube.client.GlowCubeClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "glowcube.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "glowcube.optik.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric-api": "*",
+    "minecraft": "~${mcversion}",
+    "java": ">=25"
+  }
+}
